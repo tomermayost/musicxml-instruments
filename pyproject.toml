@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musicxml-instruments"
+version = "0.1.0"
+description = "Clean-room MIT Python library for MusicXML 4.0 instrument resolution, multilingual score labels, transposition inference, and Section Strings emission."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tomer Mayost" }]
+keywords = [
+    "musicxml",
+    "musicxml-4",
+    "instruments",
+    "orchestration",
+    "transposition",
+    "midi",
+    "musescore",
+    "omr",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "build>=1.0",
+    "twine>=5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tomermayost/musicxml-instruments"
+Repository = "https://github.com/tomermayost/musicxml-instruments"
+Issues = "https://github.com/tomermayost/musicxml-instruments/issues"
+Changelog = "https://github.com/tomermayost/musicxml-instruments/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+musicxml_instruments = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --cov=musicxml_instruments --cov-report=term-missing --cov-report=html:tmp/coverage_html --cov-fail-under=90"
+markers = [
+    "integration: tests requiring local MuseScore 4 installation",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["musicxml_instruments"]
+data_file = "tmp/.coverage"
