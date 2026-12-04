@@ -445,7 +445,7 @@ INSTRUMENT_CATALOG: tuple[InstrumentSpec, ...] = (
             "saxofono contralto",
             "saxophone alto",
         ),
-        abbreviations=("A. Sax.", "Sax."),
+        abbreviations=("A. Sax.",),
     ),
     InstrumentSpec(
         key="tenor_saxophone",
@@ -1633,6 +1633,7 @@ COMPOUND_EXPAND_OVERRIDES: Mapping[str, str] = MappingProxyType(
         "T. Sax.": "Tenor Sax.",
         "Bar. Sax.": "Baritone Sax.",
         "B. Sax.": "Baritone Sax.",
+        "Sax.": "Saxophone",
         "Hn.": "Horn",
         "Bass.": "Basses",
         "Vc.": "Cello",

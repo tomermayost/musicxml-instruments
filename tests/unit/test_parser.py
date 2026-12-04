@@ -45,6 +45,12 @@ def test_every_catalog_canonical_and_plural_name_resolves():
         ("Bb Cornet 1", None, "brass.cornet", Transposition(-1, -2, 0, 2), 57),
         ("Bb Trumpet 1 / Bb Cornet 1", None, "brass.trumpet.bflat", Transposition(-1, -2, 0, 2), 57),
         ("Flugelhorn", None, "brass.flugelhorn", Transposition(-1, -2, 0, 2), 57),
+        ("Bb Soprano Sax.", None, "wind.reed.saxophone.soprano", Transposition(-1, -2, 0, 2), 65),
+        ("Eb Alto Sax. 1", None, "wind.reed.saxophone.alto", Transposition(-5, -9, 0, 3), 66),
+        ("Bb Tenor Sax.", None, "wind.reed.saxophone.tenor", Transposition(-1, -2, -1, 2), 67),
+        ("Eb Baritone Sax.", None, "wind.reed.saxophone.baritone", Transposition(-5, -9, -1, 3), 68),
+        ("Saxophone", None, "wind.reed.saxophone.alto", Transposition(-5, -9, 0, 3), 66),
+        ("Sax.", None, "wind.reed.saxophone.alto", Transposition(-5, -9, 0, 3), 66),
         ("C Basses", ("F", "4"), "brass.tuba", Transposition(), 59),
         # Clef-aware transpositions
         ("Bb Bass Clarinet", ("G", "2"), "wind.reed.clarinet.bass", Transposition(-1, -2, -1, 2), 72),
