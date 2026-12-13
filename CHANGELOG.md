@@ -2,6 +2,11 @@
 
 All notable changes to `musicxml-instruments` are documented in this file.
 
+## [0.1.1] - 2026-12-13
+
+### Changed
+- Added bilingual author attribution (`Tomer Mayost (תומר מיוסט)`) and official `Author` portfolio URL (`https://tomermayost.github.io/portfolio/`) to package metadata and documentation.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added

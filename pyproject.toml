@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "musicxml-instruments"
-version = "0.1.0"
+version = "0.1.1"
 description = "Clean-room MIT Python library for MusicXML 4.0 instrument resolution, multilingual score labels, transposition inference, and Section Strings emission."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Tomer Mayost" }]
+authors = [{ name = "Tomer Mayost (תומר מיוסט)" }]
 keywords = [
     "musicxml",
     "musicxml-4",
@@ -43,6 +43,7 @@ dev = [
 ]
 
 [project.urls]
+Author = "https://tomermayost.github.io/portfolio/"
 Homepage = "https://github.com/tomermayost/musicxml-instruments"
 Repository = "https://github.com/tomermayost/musicxml-instruments"
 Issues = "https://github.com/tomermayost/musicxml-instruments/issues"
