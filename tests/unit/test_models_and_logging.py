@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.metadata
 import io
 import logging
 
@@ -20,7 +21,7 @@ from musicxml_instruments import (
 
 
 def test_version_and_models():
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
 
     assert Clef.from_tuple(None) is None
     assert Clef.from_tuple(("", "2")) is None
@@ -93,3 +94,13 @@ def test_configure_logging_and_get_logger():
         configure_logging("TRACE")
     with pytest.raises(ValueError, match="Invalid log level"):
         configure_logging(True)
+
+
+def test_package_distribution_metadata():
+    meta = importlib.metadata.metadata("musicxml-instruments")
+    assert meta["Version"] == __version__
+    author_fields = f"{meta.get('Author', '')} {meta.get('Author-email', '')}"
+    assert "Tomer Mayost" in author_fields
+    assert "תומר מיוסט" in author_fields
+    project_urls = meta.get_all("Project-URL") or []
+    assert any("https://tomermayost.github.io/portfolio/" in u for u in project_urls)

@@ -71,4 +71,4 @@ Integration tests under `tests/integration/` automatically detect a local `MuseS
 
 ## License
 
-[MIT License](LICENSE) — Copyright (c) 2026 Tomer Mayost
+[MIT License](LICENSE) — Copyright (c) 2026 **Tomer Mayost (תומר מיוסט)** · [Portfolio](https://tomermayost.github.io/portfolio/) · [GitHub](https://github.com/tomermayost)

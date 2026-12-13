@@ -36,7 +36,7 @@ from .normalize import (
 )
 from .parser import is_unpitched_percussion_label, resolve_instrument
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "CATALOG_BY_KEY",
